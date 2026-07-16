@@ -38,7 +38,7 @@ which is rendered as a PNG image.
 ### Clone the repository
 
 ```bash
-git clone https://github.com/<git-gustavolage>/identicon.git
+git clone https://github.com/git-gustavolage/identicon.git
 cd identicon
 ```
 
